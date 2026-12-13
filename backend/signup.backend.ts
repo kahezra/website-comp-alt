@@ -31,10 +31,9 @@ signupRouter.post('/', (req, res) => {
                         username,email
                     }
                 } )
+                res.redirect("http://localhost/website-comp-alt/login")
             });
-        });  
-        
-        
+        });       
     }
 })
 

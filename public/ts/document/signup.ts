@@ -13,8 +13,9 @@ if(form) {
         let passwordValue = password.value;
         let confirmPasswordValue = confirm_password.value;
 
-        fetch("http://localhost:3000/signup", {
+        fetch("https://localhost:3001/signup", {
             method: "POST",
+            credentials: "include",
             headers: {
                 'Content-Type': 'application/json',
             },

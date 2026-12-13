@@ -6,8 +6,9 @@ if(form) {
     form.addEventListener('submit', (ev) => {
         ev.preventDefault();
 
-        fetch('http://localhost:3000/login', {
+        fetch('https://localhost:3001/login', {
             method: 'POST',
+            credentials: 'include',
             headers: {
                 "Content-Type": "application/json",
             },
